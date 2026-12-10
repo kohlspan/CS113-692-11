@@ -1,5 +1,6 @@
 #include <stdio.h>
-int main() {
+
+int main(){
   int computer_time = 785;
   //-------------------
   int d = computer_time / 1440;

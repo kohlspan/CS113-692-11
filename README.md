@@ -3,18 +3,23 @@
 
 ## WEEK 1
 Git:
-Learned about the basics of git (commit, push, etc)
+git keeps record of code, github is a website to store and share codes with other people
+git init - start tracking the folder
+git add - stages the files to will be committed, use . to add all
+git status - checks changes made to files since the last commit
+git commit - saves all changes added, use -m to write what was changed
+git push - pushes the commit up to a connected repository
 
 Data types:
-int - takes in an integer | %i
-long - extends a number specifier to hold longer values | %l
-long long - same as long, but double in size | %ll
+int - takes in an integer | %d
+long - extends an int to hold larger values | %li / %lf
+long long - same as long, but guarantees at least 64 bits | %lli / %llf
 char - takes in 1 character, surrounded with single quotes | %c
-string - does not truly exist in c, initialized by char[] and surrounded with double quotes, saves the characters like an array with a null terminator at the end | %s
-float - takes in integer with decimals | %f
+string - c does not have built in strings, made by char[] and surrounded with double quotes, saves the characters like an array with a null terminator at the end | %s
+float - takes in number with decimals | %f
 double - same as float, but stores double in size | %lf
 unsigned - specifies that the data does not hold negative values, allowing for more storage for positive numbers | %u
-in order to print out a variable with the print f command, the data specifier must be put as a standby, then separated with a comma follwed by the variabe name respectively
 
-Miscellaneous
-division - behaves like a floor division and doesn't keep decimals, unless one of the operands is a float
+Functions:
+printf() - formats a message to the terminal, uses format specifiers as placeholders for variables
+main() - main process that will run everything inside automatically
